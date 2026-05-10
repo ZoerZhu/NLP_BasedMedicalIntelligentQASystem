@@ -1,0 +1,33 @@
+# Medical Knowledge QA System - Dependencies
+
+# Core
+requests>=2.28.0
+
+# Neo4j Database
+neo4j>=5.0.0
+
+# LLM Models
+transformers>=4.30.0
+torch>=2.0.0
+
+# Web Interface
+streamlit>=1.24.0
+
+# Visualization
+pyvis>=0.3.0
+plotly>=5.15.0
+
+# Utilities
+python-dotenv>=1.0.0
+sentencepiece>=0.1.99
+tiktoken>=0.5.1
+huggingface-hub>=0.19.0
+
+# Ablation Experiment
+pandas>=1.5.0  # For experiment result analysis
+numpy>=1.21.0   # For numerical operations
+scikit-learn>=1.0.0  # For statistical analysis (optional)
+
+# Visualization
+matplotlib>=3.4.0  # For plotting
+seaborn>=0.11.0  # For data visualization

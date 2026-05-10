@@ -1,0 +1,607 @@
+[
+  {
+    "head": "感冒",
+    "relation": "has_symptom",
+    "tail": "发热"
+  },
+  {
+    "head": "感冒",
+    "relation": "has_symptom",
+    "tail": "咳嗽"
+  },
+  {
+    "head": "感冒",
+    "relation": "has_symptom",
+    "tail": "鼻塞"
+  },
+  {
+    "head": "感冒",
+    "relation": "has_symptom",
+    "tail": "流鼻涕"
+  },
+  {
+    "head": "感冒",
+    "relation": "has_symptom",
+    "tail": "喉咙痛"
+  },
+  {
+    "head": "感冒",
+    "relation": "has_complication",
+    "tail": "肺炎"
+  },
+  {
+    "head": "感冒",
+    "relation": "has_complication",
+    "tail": "中耳炎"
+  },
+  {
+    "head": "感冒",
+    "relation": "has_treatment",
+    "tail": "多休息"
+  },
+  {
+    "head": "感冒",
+    "relation": "has_treatment",
+    "tail": "多喝水"
+  },
+  {
+    "head": "感冒",
+    "relation": "has_drug",
+    "tail": "感冒灵"
+  },
+  {
+    "head": "感冒",
+    "relation": "has_drug",
+    "tail": "布洛芬"
+  },
+  {
+    "head": "感冒",
+    "relation": "has_prevention",
+    "tail": "勤洗手"
+  },
+  {
+    "head": "感冒",
+    "relation": "has_prevention",
+    "tail": "戴口罩"
+  },
+  {
+    "head": "感冒",
+    "relation": "has_prevention",
+    "tail": "增强免疫力"
+  },
+  {
+    "head": "肺炎",
+    "relation": "has_symptom",
+    "tail": "发热"
+  },
+  {
+    "head": "肺炎",
+    "relation": "has_symptom",
+    "tail": "咳嗽"
+  },
+  {
+    "head": "肺炎",
+    "relation": "has_symptom",
+    "tail": "胸痛"
+  },
+  {
+    "head": "肺炎",
+    "relation": "has_symptom",
+    "tail": "呼吸困难"
+  },
+  {
+    "head": "肺炎",
+    "relation": "has_symptom",
+    "tail": "咳痰"
+  },
+  {
+    "head": "肺炎",
+    "relation": "has_complication",
+    "tail": "呼吸衰竭"
+  },
+  {
+    "head": "肺炎",
+    "relation": "has_complication",
+    "tail": "脓胸"
+  },
+  {
+    "head": "肺炎",
+    "relation": "has_treatment",
+    "tail": "抗生素"
+  },
+  {
+    "head": "肺炎",
+    "relation": "has_treatment",
+    "tail": "吸氧"
+  },
+  {
+    "head": "肺炎",
+    "relation": "has_diagnosis",
+    "tail": "胸部X光"
+  },
+  {
+    "head": "肺炎",
+    "relation": "has_diagnosis",
+    "tail": "CT检查"
+  },
+  {
+    "head": "肺炎",
+    "relation": "has_examine",
+    "tail": "血常规"
+  },
+  {
+    "head": "肺炎",
+    "relation": "has_examine",
+    "tail": "痰培养"
+  },
+  {
+    "head": "高血压",
+    "relation": "has_symptom",
+    "tail": "头晕"
+  },
+  {
+    "head": "高血压",
+    "relation": "has_symptom",
+    "tail": "头痛"
+  },
+  {
+    "head": "高血压",
+    "relation": "has_symptom",
+    "tail": "胸闷"
+  },
+  {
+    "head": "高血压",
+    "relation": "has_symptom",
+    "tail": "视力模糊"
+  },
+  {
+    "head": "高血压",
+    "relation": "has_complication",
+    "tail": "心脏病"
+  },
+  {
+    "head": "高血压",
+    "relation": "has_complication",
+    "tail": "中风"
+  },
+  {
+    "head": "高血压",
+    "relation": "has_complication",
+    "tail": "肾脏损害"
+  },
+  {
+    "head": "高血压",
+    "relation": "has_complication",
+    "tail": "视网膜病变"
+  },
+  {
+    "head": "高血压",
+    "relation": "has_treatment",
+    "tail": "降压药"
+  },
+  {
+    "head": "高血压",
+    "relation": "has_treatment",
+    "tail": "低盐饮食"
+  },
+  {
+    "head": "高血压",
+    "relation": "has_treatment",
+    "tail": "适度运动"
+  },
+  {
+    "head": "高血压",
+    "relation": "has_prevention",
+    "tail": "低盐饮食"
+  },
+  {
+    "head": "高血压",
+    "relation": "has_prevention",
+    "tail": "戒烟限酒"
+  },
+  {
+    "head": "高血压",
+    "relation": "has_prevention",
+    "tail": "控制体重"
+  },
+  {
+    "head": "高血压",
+    "relation": "has_diagnosis",
+    "tail": "血压测量"
+  },
+  {
+    "head": "高血压",
+    "relation": "has_examine",
+    "tail": "心电图"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_symptom",
+    "tail": "多饮"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_symptom",
+    "tail": "多尿"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_symptom",
+    "tail": "体重下降"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_symptom",
+    "tail": "乏力"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_symptom",
+    "tail": "视力模糊"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_complication",
+    "tail": "糖尿病足"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_complication",
+    "tail": "视网膜病变"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_complication",
+    "tail": "肾脏病变"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_complication",
+    "tail": "心血管疾病"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_treatment",
+    "tail": "胰岛素"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_treatment",
+    "tail": "二甲双胍"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_treatment",
+    "tail": "控制饮食"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_treatment",
+    "tail": "适度运动"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_prevention",
+    "tail": "控制饮食"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_prevention",
+    "tail": "适度运动"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_prevention",
+    "tail": "定期体检"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_diagnosis",
+    "tail": "血糖检测"
+  },
+  {
+    "head": "糖尿病",
+    "relation": "has_examine",
+    "tail": "糖化血红蛋白"
+  },
+  {
+    "head": "心脏病",
+    "relation": "has_symptom",
+    "tail": "胸闷"
+  },
+  {
+    "head": "心脏病",
+    "relation": "has_symptom",
+    "tail": "心悸"
+  },
+  {
+    "head": "心脏病",
+    "relation": "has_symptom",
+    "tail": "胸痛"
+  },
+  {
+    "head": "心脏病",
+    "relation": "has_symptom",
+    "tail": "呼吸困难"
+  },
+  {
+    "head": "心脏病",
+    "relation": "has_symptom",
+    "tail": "水肿"
+  },
+  {
+    "head": "心脏病",
+    "relation": "has_complication",
+    "tail": "心力衰竭"
+  },
+  {
+    "head": "心脏病",
+    "relation": "has_complication",
+    "tail": "心律失常"
+  },
+  {
+    "head": "心脏病",
+    "relation": "has_treatment",
+    "tail": "心脏支架"
+  },
+  {
+    "head": "心脏病",
+    "relation": "has_treatment",
+    "tail": "药物治疗"
+  },
+  {
+    "head": "心脏病",
+    "relation": "has_treatment",
+    "tail": "心脏搭桥"
+  },
+  {
+    "head": "心脏病",
+    "relation": "has_examine",
+    "tail": "心电图"
+  },
+  {
+    "head": "心脏病",
+    "relation": "has_examine",
+    "tail": "心脏彩超"
+  },
+  {
+    "head": "心脏病",
+    "relation": "has_examine",
+    "tail": "冠脉CT"
+  },
+  {
+    "head": "脑卒中",
+    "relation": "has_symptom",
+    "tail": "偏瘫"
+  },
+  {
+    "head": "脑卒中",
+    "relation": "has_symptom",
+    "tail": "言语不清"
+  },
+  {
+    "head": "脑卒中",
+    "relation": "has_symptom",
+    "tail": "口眼歪斜"
+  },
+  {
+    "head": "脑卒中",
+    "relation": "has_symptom",
+    "tail": "意识障碍"
+  },
+  {
+    "head": "脑卒中",
+    "relation": "has_complication",
+    "tail": "肺部感染"
+  },
+  {
+    "head": "脑卒中",
+    "relation": "has_complication",
+    "tail": "压疮"
+  },
+  {
+    "head": "脑卒中",
+    "relation": "has_treatment",
+    "tail": "溶栓治疗"
+  },
+  {
+    "head": "脑卒中",
+    "relation": "has_treatment",
+    "tail": "介入治疗"
+  },
+  {
+    "head": "脑卒中",
+    "relation": "has_treatment",
+    "tail": "康复训练"
+  },
+  {
+    "head": "脑卒中",
+    "relation": "has_diagnosis",
+    "tail": "头颅CT"
+  },
+  {
+    "head": "脑卒中",
+    "relation": "has_diagnosis",
+    "tail": "MRI检查"
+  },
+  {
+    "head": "肺癌",
+    "relation": "has_symptom",
+    "tail": "咳嗽"
+  },
+  {
+    "head": "肺癌",
+    "relation": "has_symptom",
+    "tail": "咳血"
+  },
+  {
+    "head": "肺癌",
+    "relation": "has_symptom",
+    "tail": "胸痛"
+  },
+  {
+    "head": "肺癌",
+    "relation": "has_symptom",
+    "tail": "体重下降"
+  },
+  {
+    "head": "肺癌",
+    "relation": "has_complication",
+    "tail": "转移"
+  },
+  {
+    "head": "肺癌",
+    "relation": "has_treatment",
+    "tail": "化疗"
+  },
+  {
+    "head": "肺癌",
+    "relation": "has_treatment",
+    "tail": "放疗"
+  },
+  {
+    "head": "肺癌",
+    "relation": "has_treatment",
+    "tail": "手术"
+  },
+  {
+    "head": "肺癌",
+    "relation": "has_diagnosis",
+    "tail": "病理活检"
+  },
+  {
+    "head": "肺癌",
+    "relation": "has_diagnosis",
+    "tail": "胸部CT"
+  },
+  {
+    "head": "胃癌",
+    "relation": "has_symptom",
+    "tail": "上腹痛"
+  },
+  {
+    "head": "胃癌",
+    "relation": "has_symptom",
+    "tail": "食欲减退"
+  },
+  {
+    "head": "胃癌",
+    "relation": "has_symptom",
+    "tail": "体重下降"
+  },
+  {
+    "head": "胃癌",
+    "relation": "has_symptom",
+    "tail": "呕血"
+  },
+  {
+    "head": "胃癌",
+    "relation": "has_complication",
+    "tail": "转移"
+  },
+  {
+    "head": "胃癌",
+    "relation": "has_treatment",
+    "tail": "手术"
+  },
+  {
+    "head": "胃癌",
+    "relation": "has_treatment",
+    "tail": "化疗"
+  },
+  {
+    "head": "胃癌",
+    "relation": "has_treatment",
+    "tail": "放疗"
+  },
+  {
+    "head": "肝炎",
+    "relation": "has_symptom",
+    "tail": "乏力"
+  },
+  {
+    "head": "肝炎",
+    "relation": "has_symptom",
+    "tail": "食欲减退"
+  },
+  {
+    "head": "肝炎",
+    "relation": "has_symptom",
+    "tail": "恶心"
+  },
+  {
+    "head": "肝炎",
+    "relation": "has_symptom",
+    "tail": "黄疸"
+  },
+  {
+    "head": "肝炎",
+    "relation": "has_complication",
+    "tail": "肝硬化"
+  },
+  {
+    "head": "肝炎",
+    "relation": "has_complication",
+    "tail": "肝癌"
+  },
+  {
+    "head": "肝炎",
+    "relation": "has_treatment",
+    "tail": "抗病毒治疗"
+  },
+  {
+    "head": "肝炎",
+    "relation": "has_treatment",
+    "tail": "保肝治疗"
+  },
+  {
+    "head": "肝炎",
+    "relation": "has_examine",
+    "tail": "肝功能检查"
+  },
+  {
+    "head": "肝炎",
+    "relation": "has_examine",
+    "tail": "乙肝五项"
+  },
+  {
+    "head": "胃炎",
+    "relation": "has_symptom",
+    "tail": "上腹痛"
+  },
+  {
+    "head": "胃炎",
+    "relation": "has_symptom",
+    "tail": "腹胀"
+  },
+  {
+    "head": "胃炎",
+    "relation": "has_symptom",
+    "tail": "恶心"
+  },
+  {
+    "head": "胃炎",
+    "relation": "has_symptom",
+    "tail": "反酸"
+  },
+  {
+    "head": "胃炎",
+    "relation": "has_treatment",
+    "tail": "抑酸药"
+  },
+  {
+    "head": "胃炎",
+    "relation": "has_treatment",
+    "tail": "保护胃黏膜"
+  },
+  {
+    "head": "胃炎",
+    "relation": "has_treatment",
+    "tail": "饮食调理"
+  },
+  {
+    "head": "胃炎",
+    "relation": "has_diagnosis",
+    "tail": "胃镜检查"
+  }
+]

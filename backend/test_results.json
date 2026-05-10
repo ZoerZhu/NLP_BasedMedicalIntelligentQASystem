@@ -1,0 +1,259 @@
+{
+  "test_results": [
+    {
+      "question": "感冒有什么症状?",
+      "category": "symptom",
+      "status": "PASS",
+      "result": {
+        "question": "感冒有什么症状?",
+        "answer": "This is a test response",
+        "success": true,
+        "has_context": false,
+        "elapsed_time": 0.0,
+        "model": "mock-model",
+        "extracted_entities": [
+          "感冒"
+        ],
+        "standardized_entities": [
+          "感冒"
+        ],
+        "retrieved_count": 0,
+        "total_time": 4.098306179046631
+      }
+    },
+    {
+      "question": "肺炎有哪些并发症?",
+      "category": "complication",
+      "status": "PASS",
+      "result": {
+        "question": "肺炎有哪些并发症?",
+        "answer": "This is a test response",
+        "success": true,
+        "has_context": false,
+        "elapsed_time": 0.0,
+        "model": "mock-model",
+        "extracted_entities": [
+          "肺炎"
+        ],
+        "standardized_entities": [
+          "肺炎"
+        ],
+        "retrieved_count": 0,
+        "total_time": 4.0877580642700195
+      }
+    },
+    {
+      "question": "高血压用什么药物治疗?",
+      "category": "drug",
+      "status": "PASS",
+      "result": {
+        "question": "高血压用什么药物治疗?",
+        "answer": "This is a test response",
+        "success": true,
+        "has_context": false,
+        "elapsed_time": 0.0,
+        "model": "mock-model",
+        "extracted_entities": [
+          "高血压"
+        ],
+        "standardized_entities": [
+          "高血压"
+        ],
+        "retrieved_count": 0,
+        "total_time": 4.062023401260376
+      }
+    },
+    {
+      "question": "糖尿病的预防措施有哪些?",
+      "category": "prevention",
+      "status": "PASS",
+      "result": {
+        "question": "糖尿病的预防措施有哪些?",
+        "answer": "This is a test response",
+        "success": true,
+        "has_context": false,
+        "elapsed_time": 0.0,
+        "model": "mock-model",
+        "extracted_entities": [
+          "糖尿病"
+        ],
+        "standardized_entities": [
+          "糖尿病"
+        ],
+        "retrieved_count": 0,
+        "total_time": 4.08153510093689
+      }
+    },
+    {
+      "question": "心脏病需要做什么检查?",
+      "category": "exam",
+      "status": "PASS",
+      "result": {
+        "question": "心脏病需要做什么检查?",
+        "answer": "This is a test response",
+        "success": true,
+        "has_context": false,
+        "elapsed_time": 0.0,
+        "model": "mock-model",
+        "extracted_entities": [
+          "心脏病"
+        ],
+        "standardized_entities": [
+          "心脏病"
+        ],
+        "retrieved_count": 0,
+        "total_time": 4.088957071304321
+      }
+    },
+    {
+      "question": "脑卒中的治疗方法?",
+      "category": "treatment",
+      "status": "PASS",
+      "result": {
+        "question": "脑卒中的治疗方法?",
+        "answer": "This is a test response",
+        "success": true,
+        "has_context": false,
+        "elapsed_time": 0.0,
+        "model": "mock-model",
+        "extracted_entities": [
+          "脑卒中"
+        ],
+        "standardized_entities": [
+          "脑卒中"
+        ],
+        "retrieved_count": 0,
+        "total_time": 4.083868026733398
+      }
+    },
+    {
+      "question": "引起肺炎的原因是什么?",
+      "category": "cause",
+      "status": "PASS",
+      "result": {
+        "question": "引起肺炎的原因是什么?",
+        "answer": "This is a test response",
+        "success": true,
+        "has_context": false,
+        "elapsed_time": 0.0,
+        "model": "mock-model",
+        "extracted_entities": [
+          "肺炎"
+        ],
+        "standardized_entities": [
+          "肺炎"
+        ],
+        "retrieved_count": 0,
+        "total_time": 4.046085596084595
+      }
+    },
+    {
+      "question": "感冒和肺炎有什么区别?",
+      "category": "comparison",
+      "status": "PASS",
+      "result": {
+        "question": "感冒和肺炎有什么区别?",
+        "answer": "This is a test response",
+        "success": true,
+        "has_context": false,
+        "elapsed_time": 0.0,
+        "model": "mock-model",
+        "extracted_entities": [
+          "感冒",
+          "肺炎"
+        ],
+        "standardized_entities": [
+          "感冒",
+          "肺炎"
+        ],
+        "retrieved_count": 0,
+        "total_time": 4.062801361083984
+      }
+    },
+    {
+      "question": "降压药有什么副作用?",
+      "category": "side_effect",
+      "status": "PASS",
+      "result": {
+        "question": "降压药有什么副作用?",
+        "answer": "This is a test response",
+        "success": true,
+        "has_context": false,
+        "elapsed_time": 0.0,
+        "model": "mock-model",
+        "extracted_entities": [
+          "降压药"
+        ],
+        "standardized_entities": [
+          "降压药"
+        ],
+        "retrieved_count": 0,
+        "total_time": 4.096215724945068
+      }
+    },
+    {
+      "question": "如何诊断高血压?",
+      "category": "diagnosis",
+      "status": "PASS",
+      "result": {
+        "question": "如何诊断高血压?",
+        "answer": "This is a test response",
+        "success": true,
+        "has_context": false,
+        "elapsed_time": 0.0,
+        "model": "mock-model",
+        "extracted_entities": [
+          "高血压"
+        ],
+        "standardized_entities": [
+          "高血压"
+        ],
+        "retrieved_count": 0,
+        "total_time": 4.082245349884033
+      }
+    },
+    {
+      "question": "发烧咳嗽怎么办?",
+      "category": "symptom",
+      "status": "PASS",
+      "result": {
+        "question": "发烧咳嗽怎么办?",
+        "answer": "This is a test response",
+        "success": true,
+        "has_context": false,
+        "elapsed_time": 0.0,
+        "model": "mock-model",
+        "extracted_entities": [
+          "咳嗽"
+        ],
+        "standardized_entities": [
+          "咳嗽"
+        ],
+        "retrieved_count": 0,
+        "total_time": 4.098445177078247
+      }
+    },
+    {
+      "question": "阿司匹林用于治疗什么疾病?",
+      "category": "drug",
+      "status": "PASS",
+      "result": {
+        "question": "阿司匹林用于治疗什么疾病?",
+        "answer": "This is a test response",
+        "success": true,
+        "has_context": false,
+        "elapsed_time": 0.0,
+        "model": "mock-model",
+        "extracted_entities": [
+          "阿司匹林"
+        ],
+        "standardized_entities": [
+          "阿司匹林"
+        ],
+        "retrieved_count": 0,
+        "total_time": 4.082928895950317
+      }
+    }
+  ],
+  "timestamp": "2026-02-25T17:21:01.326304"
+}
